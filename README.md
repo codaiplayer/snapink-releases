@@ -30,6 +30,8 @@ The built-in Windows capture tool was slow and buggy for me, the pen often did n
 
 ## Download
 
+> **Updating from 0.4.3 or older:** the updater signing key changed in 0.4.4, so please download and install 0.4.4 manually once. After that, auto-update works again. (0.4.3 이하는 이번 한 번만 직접 설치해 주세요.)
+
 Get the latest installer from the [Releases page](https://github.com/codaiplayer/snapink-releases/releases) (`SnapInk_x.y.z_x64-setup.exe` for Windows).
 
 Windows SmartScreen may say the publisher is unknown because the installer is not code-signed yet. Choose "More info" then "Run anyway".
